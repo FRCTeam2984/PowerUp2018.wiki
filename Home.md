@@ -11,6 +11,6 @@ This results in the goals of the project which are to:
  - Create a versatile platform for the creation of new subsystems
  - Integrate odometry and vision information into a drive control
 
-A fair bit of the code found in this repository is taken from the Cheesy Poofs which we thank for providing their source every year. In their tradition we have decided to lincese all our changes under the MIT licese which means that you can you all the source code in the repository provided you give Team 2984 and Team 254 (the Cheesy Poofs) credit.
+A fair bit of the code found in this repository is taken from the Cheesy Poofs which we thank for providing their source every year. In their tradition we have decided to license all our changes under the MIT license which means that you can you all the source code in the repository provided you give Team 2984 and Team 254 (the Cheesy Poofs) credit.
 
 Good luck to all the other teams out there!
