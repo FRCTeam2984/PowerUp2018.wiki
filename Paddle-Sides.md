@@ -7,7 +7,7 @@ You also need to have a try/catch block to catch for the error
 Where you should run afterwards
 ```java
 catch(IncorrectGameData e) {
-    System.out.println(e.errorData);
+    System.out.println(e.getErrorData());
 }
 ```
 To get the sides, an array of enumerations of type PaddleSide:
